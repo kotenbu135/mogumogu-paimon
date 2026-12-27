@@ -48,6 +48,7 @@ describe('ゲームデータと画像の整合性', () => {
 
 describe('Ver.7.3 までの追加データ', () => {
   it.each([
+    ['HeartOfTheFurnace', '炉炎溶錬の心', 'サブアタッカー用'],
     ['EpochalAdvent', '創始の遺物', 'メインアタッカー用(v4以降)'],
     ['EmpyreanSojourn', '遥天奉翠華引', 'サブアタッカー用'],
   ])('聖遺物セット %s が登録されている', (key, name, groupLabel) => {
