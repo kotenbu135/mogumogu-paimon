@@ -506,6 +506,8 @@ DefendersWill                     // 守護の心
 DesertPavilionChronicle           // 砂上の楼閣の史話
 EchoesOfAnOffering                // 来歆の余響
 EmblemOfSeveredFate               // 絶縁の旗印
+EmpyreanSojourn                   // 遥天奉翠華引
+EpochalAdvent                     // 創始の遺物
 FinaleOfTheDeepGalleries          // 深廊の終曲
 FlowerOfParadiseLost              // 楽園の絶花
 FragmentOfHarmonicWhimsy          // 諧律奇想の断章
