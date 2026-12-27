@@ -79,6 +79,8 @@ export const en: Translations = {
     DesertPavilionChronicle: 'Desert Pavilion Chronicle',
     EchoesOfAnOffering: 'Echoes of an Offering',
     EmblemOfSeveredFate: 'Emblem of Severed Fate',
+    EmpyreanSojourn: 'Empyrean Sojourn',
+    EpochalAdvent: 'Epochal Advent',
     FinaleOfTheDeepGalleries: 'Finale of the Deep Galleries',
     FlowerOfParadiseLost: 'Flower of Paradise Lost',
     FragmentOfHarmonicWhimsy: 'Fragment of Harmonic Whimsy',
